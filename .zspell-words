@@ -33,7 +33,6 @@ cbg
 clientip
 csv
 dedup
-doesn
 erex
 eval
 fullname
@@ -43,7 +42,6 @@ mens
 playstore
 rex
 sampledata
-shouldn
 sortby
 sourcetype
 sourcetypes
@@ -54,5 +52,15 @@ txt
 uid
 useragent
 userdataset
-ve
 winlogs
+appendcols
+chan
+cmd
+doronveltzer
+fn
+gmail
+http
+httpcode
+mvcount
+tbd
+veltzer

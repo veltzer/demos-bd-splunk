@@ -24,13 +24,13 @@ In we have N filters we can reorder the filters in N! ways.
 
 The question is in what order do we want the filters?
 
-Thw answer:
+The answer:
 data source | strongest filter | second strongest filter | ...
 
 Why?
 TBD
 
-It is obvous that the second of these is better
+It is obvious that the second of these is better
 
 ```text
 data source | filter only women | filter only certain cases of cancer
